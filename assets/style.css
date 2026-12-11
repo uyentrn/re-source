@@ -222,3 +222,18 @@ button.chip2{border:0;font-family:inherit;color:inherit;cursor:pointer}.chip2.on
 .pts{min-width:0}.loop{max-width:378px;margin:0 auto}section{padding:50.4px 0}}
 @media (max-width:520px){.act .btn.sm.hide{display:none}.stats{grid-template-columns:1fr}.fcols{grid-template-columns:1fr}.nav{padding-left:12.6px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+@media (max-width:430px){
+.nav-wrap{padding-left:10px;padding-right:10px}
+.nav{gap:4px;padding:6px 6px 6px 11px}
+.brand{gap:6px;font-size:15px}
+.logo{width:28px;height:28px;font-size:15px}
+.act{gap:2px;margin-left:auto}
+.ic{width:32px;height:32px}
+.ic.txt{padding:0 8px;font-size:12px}
+.act .btn.sm{padding:7px 12px;font-size:12.5px}
+.chip{font-size:0;gap:0;padding:3px}
+.chip b{width:26px;height:26px}
+.links{top:52px}
+#theme{font-size:20px}
+}
